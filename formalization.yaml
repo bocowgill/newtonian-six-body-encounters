@@ -46,7 +46,7 @@ sources:
     location: "The occupation method and the discussion of the six-body obstruction"
     authors:
       - Toru Tanaka
-    relationship: adapts
+    relationship: background
     note: "The six-body result uses the general occupation method with a different phase-volume estimate."
   - title: "Five-body global motion in Lean"
     type: other
@@ -54,7 +54,7 @@ sources:
     location: "Pinned MIT-licensed library"
     authors:
       - Toru Tanaka
-    relationship: adapts
+    relationship: other
     license: MIT
     note: >-
       The proof uses the general force, conservation, occupation and volume-slicing modules.
