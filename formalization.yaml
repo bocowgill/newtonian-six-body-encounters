@@ -31,7 +31,7 @@ sources:
   - title: "Two-sided elliptic encounters in the Newtonian six-body problem"
     type: original-proof
     location: "AUDIT.md and RESEARCH-NOTE.md"
-    relationship: formalizes
+    relationship: other
     note: "The audit describes the equal-phase comparison and the dyadic proof used in Lean."
   - title: "Fifteen problems in mathematical physics"
     type: paper
