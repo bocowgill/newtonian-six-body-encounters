@@ -1,0 +1,100 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: v0.4
+project:
+  name: "A null set for two-sided elliptic encounters in the Newtonian six-body problem"
+  description: >-
+    Fix six positive point masses in three-dimensional Newtonian gravity. Under
+    uniform scaled bounds, a compact three-body encounter lies between long
+    incoming and outgoing flights, each carrying a uniformly nondegenerate
+    elliptic binary and ending in a close approach involving an exterior body.
+    The binary can change across the encounter, and the two endpoint contacts can
+    use the same exterior body. The set of initial states in a fixed compact
+    collision-free set that admit these encounters at unbounded speed scales
+    within a fixed time horizon has Lebesgue measure zero. The proof obtains two
+    signed ray constraints from a comparison of the triple motions and combines
+    their phase volume with angular momentum conservation and dyadic occupation
+    estimates.
+  authors:
+    - Bo Cowgill
+  responsible_maintainers:
+    - Bo Cowgill
+  license: Apache-2.0
+classification:
+  arxiv:
+    - math.DS
+    - math-ph
+  msc2020:
+    - "70F10"
+    - "70F16"
+    - "37N05"
+sources:
+  - title: "Two-sided elliptic encounters in the Newtonian six-body problem"
+    type: original-proof
+    location: "AUDIT.md and RESEARCH-NOTE.md"
+    relationship: formalizes
+    note: "The audit describes the equal-phase comparison and the dyadic proof used in Lean."
+  - title: "Fifteen problems in mathematical physics"
+    type: paper
+    id: "https://math.caltech.edu/SimonPapers/R27.pdf#page=2"
+    location: "Problem 1A"
+    authors:
+      - Barry Simon
+    relationship: background
+  - title: "Almost-Everywhere Global Classical Motion for Five Newtonian Bodies"
+    type: paper
+    id: "https://hexagonmath.org/2612.03496v1"
+    location: "The occupation method and the discussion of the six-body obstruction"
+    authors:
+      - Toru Tanaka
+    relationship: adapts
+    note: "The six-body result uses the general occupation method with a different phase-volume estimate."
+  - title: "Five-body global motion in Lean"
+    type: other
+    id: "https://github.com/truth-mines/five-body-global-motion/tree/43d3e78ee59b3d6f149a3f48da02b8c474c96ae8"
+    location: "Pinned MIT-licensed library"
+    authors:
+      - Toru Tanaka
+    relationship: adapts
+    license: MIT
+    note: >-
+      The proof uses the general force, conservation, occupation and volume-slicing modules.
+      The imported slice has one compatibility edit for Lean 4.36.0.
+  - title: "A general improbability result for non-collision singularities as subsystems with at most four particles"
+    type: paper
+    id: "https://arxiv.org/abs/2609.00876"
+    location: "The final-cluster analysis for restricted noncollision subsystems"
+    authors:
+      - Manuel Quaschner
+    relationship: background
+automation:
+  methods:
+    - method: agent
+      framework: "OpenAI Codex"
+      tool_setup: >-
+        Codex assisted with the mathematical development, proof audit, Lean formalization,
+        and submission preparation. Lean checked the full theorem. The local comparison used
+        the Lean 4.36.0 toolchain and its bundled con-ron checker.
+status:
+  scope: "The uniformly nondegenerate two-sided six-body encounter class stated in Challenge.lean."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: SixBody.null_of_two_sided_encounters
+      file: SixBody/Null.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+fidelity:
+  divergences: >-
+    The mathematical claim is restricted to the stated two-sided encounter geometry
+    with constants uniform over the sequence of speeds. The proof handles bounded
+    normalized length by a direct phase-volume count. Ambient time curves express
+    derivatives at the endpoints of the regular interval. Deriving such encounters
+    from general finite-lifetime solutions is outside the scope.
+review:
+  status: agent-reviewed
+  notes: >-
+    A self-audit by Codex checked the argument against the Lean model and the
+    compared theorem. The full Solution builds with warnings treated as errors.
+    Comparator and independent kernel replay were run locally.

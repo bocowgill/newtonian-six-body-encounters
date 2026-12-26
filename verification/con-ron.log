@@ -1,0 +1,31 @@
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: parse done: 51165 fold records — 51157 declarations after the 8 built-in prelude records (8 stream copies of prelude records dropped) t=0.752s (parse 0.752s)
+con-ron: install 0/51165 basis t=0.752s
+con-ron: install 4000/51165 thm Lean.Omega.LinearCombo.coordinate_eval_5 t=2.054s
+con-ron: install 8000/51165 def Set.fintypeSingleton t=2.301s
+con-ron: install 12000/51165 thm ne_of_apply_ne t=2.499s
+con-ron: install 16000/51165 thm _private.Mathlib.MeasureTheory.Measure.AEDisjoint.0.MeasureTheory.exists_null_pairwise_disjoint_sdiff._simp_1_4 t=2.841s
+con-ron: install 20000/51165 thm Finsupp.single_eq_same t=3.178s
+con-ron: install 24000/51165 thm MvPolynomial.C._proof_2 t=3.598s
+con-ron: install 28000/51165 thm Complex.log_re t=4.004s
+con-ron: install 32000/51165 thm closure_prod_eq t=4.410s
+con-ron: install 36000/51165 def integrableOn_Icc_iff_integrableOn_Ioc'._auto_1 t=4.777s
+con-ron: install 40000/51165 thm HasFiniteFPowerSeriesOnBall.finite t=5.251s
+con-ron: install 44000/51165 thm MeasureTheory.IntegrableOn.of_ae_sdiff_eq_zero t=5.692s
+con-ron: install 48000/51165 thm _private.Mathlib.MeasureTheory.Covering.Besicovitch.0.Besicovitch.exist_disjoint_covering_families._simp_1_3 t=6.102s
+con-ron: install done: 51165/51165 declarations installed, 50165 checks pending t=8.735s (install 7.983s)
+con-ron: check 4000/50165 theorem inf_eq_left t=9.127s
+con-ron: check 8000/50165 theorem CompletelyDistribLattice.sdiff_le_iff t=9.762s
+con-ron: check 12000/50165 theorem eq_of_abs_sub_nonpos t=10.253s
+con-ron: check 16000/50165 theorem MeasureTheory.Measure.liftLinear._proof_5 t=10.853s
+con-ron: check 20000/50165 theorem pow_mul t=11.529s
+con-ron: check 24000/50165 definition WithBot.decidableLE.match_1 t=12.386s
+con-ron: check 28000/50165 theorem _private.Mathlib.Analysis.SpecialFunctions.Pow.NNReal.0.ENNReal.rpow_one._simp_1_2 t=13.589s
+con-ron: check 32000/50165 definition Filter.liminf_le_limsup._auto_3 t=14.812s
+con-ron: check 36000/50165 theorem Filter.lift'_inf_principal_eq t=16.243s
+con-ron: check 40000/50165 theorem Pi.hasSum t=18.272s
+con-ron: check 44000/50165 theorem intervalIntegral.integral_sub t=21.255s
+con-ron: check 48000/50165 theorem _private.Mathlib.MeasureTheory.Function.Jacobian.0.ApproximatesLinearOn.norm_fderiv_sub_le._simp_1_1 t=23.185s
+con-ron: check done: 50165/50165 t=24.801s (check 16.066s)
+con-ron: done: parse 0.752s, install 7.983s, check 16.066s, 2 workers t=24.801s
+con-ron: accepted 51135 declarations (--verified)

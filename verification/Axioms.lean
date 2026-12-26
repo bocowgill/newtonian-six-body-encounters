@@ -1,0 +1,55 @@
+module
+import Solution
+
+#print axioms SixBody.angular_window_volume
+#print axioms SixBody.extrapolation_identity
+#print axioms SixBody.normalized_ray_of_contact
+#print axioms SixBody.Kepler.spin_spin
+#print axioms SixBody.Kepler.energy_hasDerivAt
+#print axioms SixBody.Kepler.eccentricityVector_hasDerivAt
+#print axioms SixBody.Kepler.scaledMomentum_hasDerivAt
+#print axioms SixBody.Kepler.chart_hasDerivAt
+#print axioms SixBody.Kepler.rotate_first_hasDerivAt
+#print axioms SixBody.Kepler.rotate_second_hasDerivAt
+#print axioms SixBody.Kepler.rotate_inverse
+#print axioms SixBody.Kepler.reconstruct
+#print axioms SixBody.acceleration_eq_force
+#print axioms SixBody.IsRegularOn.toRegular
+#print axioms SixBody.interval_occupation
+#print axioms SixBody.momentum_eq_initial
+#print axioms SixBody.angular_eq_initial
+#print axioms SixBody.isClosed_raySet
+#print axioms SixBody.raySet_volume
+#print axioms SixBody.joint_angular_volume
+#print axioms SixBody.mem_velocity_tube_of_two_tests
+#print axioms SixBody.tube_subset_grid
+#print axioms SixBody.volume_tube_le
+#print axioms SixBody.volume_tube_le_quadratic
+#print axioms SixBody.mem_position_tube_of_test
+#print axioms SixBody.isCompact_tube
+#print axioms SixBody.same_edge_volume
+#print axioms SixBody.large_exterior_budget
+#print axioms SixBody.small_exterior_budget
+#print axioms SixBody.null_of_dyadic_estimates
+#print axioms SixBody.null_of_two_dyadic_scales
+#print axioms SixBody.acceleration_smul
+#print axioms SixBody.regular_rescale
+#print axioms SixBody.grav_lipschitz_away
+#print axioms SixBody.externalField_variation
+#print axioms SixBody.stability_of_integrable_kernel
+#print axioms SixBody.coupled_stability
+#print axioms FiveBodyGlobalMotion.newton_occupation
+#print axioms FiveBodyGlobalMotion.PairMass.jacobi_spin
+#print axioms FiveBodyGlobalMotion.volume_spin_tube
+
+#print axioms SixBody.two_signed_rays_on_observed_fiber
+#print axioms SixBody.two_signed_rays_on_labeled_fiber
+#print axioms SixBody.isCompact_observed
+#print axioms SixBody.measurableSet_dyadicObserved
+#print axioms SixBody.measurableSet_largeDyadicRegion
+#print axioms SixBody.encounter_dyadic_interval
+#print axioms SixBody.labeled_observed_volume
+#print axioms SixBody.exists_largeDyadic_volumeBound
+#print axioms SixBody.boundedLength_null
+#print axioms SixBody.exists_largeLength_null
+#print axioms SixBody.null_of_two_sided_encounters
